@@ -1,0 +1,16 @@
+.container2 {
+    display: flex;
+    align-items: center; 
+    background-color: rgb(37, 32, 32);
+    padding: 30px;
+    color: rgba(228, 255, 250, 0.963);
+    border-radius: 10px;
+    gap: 3%
+}
+
+.container {
+    margin-top: 80px;
+    background-color: rgb(199, 186, 171);
+    padding: 30px;
+    border-radius: 10px;
+}
